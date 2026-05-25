@@ -1,0 +1,74 @@
+{
+  "accuracy": 0.25,
+  "rows": 30,
+  "features": [
+    "calories",
+    "protein_g",
+    "carbs_g",
+    "fat_g",
+    "prep_time_min",
+    "cost_usd",
+    "meal_type",
+    "cuisine"
+  ],
+  "target": "diet_label",
+  "classes": [
+    "balanced",
+    "high-protein",
+    "keto",
+    "vegan",
+    "vegetarian",
+    "weight-loss"
+  ],
+  "classification_report": {
+    "balanced": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "high-protein": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "keto": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "vegan": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "vegetarian": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "weight-loss": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 0.25,
+    "macro avg": {
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.3333333333333333,
+      "support": 8.0
+    },
+    "weighted avg": {
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1-score": 0.25,
+      "support": 8.0
+    }
+  }
+}
